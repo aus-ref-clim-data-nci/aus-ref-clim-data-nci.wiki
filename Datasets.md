@@ -1,0 +1,60 @@
+A stocktake of relevant datasets was undertaken in April 2021 (see [spreadsheet](https://docs.google.com/spreadsheets/d/1gDlvRsg8OjiiTi2KKs4le9STxg_iCvBGLvRd33LDfq8/edit?usp=sharing)).
+
+Below is a tentative list of datasets to be included in the collection (stored at `/g/data/ia39` unless otherwise stated).
+Many are partial as opposed to complete replicas.
+
+### Australian
+
+- *BARRA (ma05/cj37)*
+- *AGCD (zv2)*
+- *ANU Climate 2.0 (gh70)* 
+
+### Reanalysis
+
+Atmosphere:
+- [Twentieth Century Reanalysis (20CR)](https://psl.noaa.gov/data/20thC_Rean/)
+- [Japanese 55-year Reanalysis (JRA-55)](https://jra.kishou.go.jp/JRA-55/index_en.html) 
+- [Modern Era Retrospective-Analysis for Research and Applications (MERRA2)](https://gmao.gsfc.nasa.gov/reanalysis/MERRA-2/)
+- *ERA-Interim (ub4)*
+- *ERA5 (zz93/rt52)* (may need to store fields that NCI won't support in ia39)
+
+Coupled:
+- [Climate Forecast System Reanalysis (CFSR)](https://cfs.ncep.noaa.gov/cfsr/) 
+
+Ocean:
+- [ECMWF Ocean Reanalysis System (ORAS5)](https://www.ecmwf.int/en/research/climate-reanalysis/ocean-reanalysis)
+- Copernicus Marine Environment Monitoring Service (CMEMS) reanalysis
+- [Simple Ocean Data Assimilation (SODA)](https://www.soda.umd.edu/)
+
+Sea level:
+- Copernicus Marine Environment Monitoring Service (CMEMS) sea level
+
+### Precipitation
+
+- [CPC Merged Analysis of Precipitation (CMAP)](https://www.cpc.ncep.noaa.gov/products/global_precip/html/wpage.cmap.html)
+- [Frequent Rainfall Observations on GridS (FROGS)](https://frogs.prod.lamp.cnrs.fr/)
+- [NOAA CPC Morphing Technique (CMORPH) precipitation](https://www.cpc.ncep.noaa.gov/products/janowiak/cmorph_description.html)
+- [Global Precipitation Climatology Centre (GPCC)](https://www.dwd.de/EN/ourservices/gpcc/gpcc.html) 
+- [Global Precipitation Climatology Project (GPCP)](https://www.ncei.noaa.gov/products/climate-data-records/precipitation-gpcp-daily)
+- [Integrated Multi-satellitE Retrievals for GPM (GPM-IMERGE)](http://climate-cms.wikis.unsw.edu.au/GPM-IMERG)
+-  Global Sub-Daily Rainfall Dataset (GSDR) 
+
+### Surface (land) temperature
+
+- [CRUTEM](https://crudata.uea.ac.uk/cru/data//temperature/)
+- [HadGHCND](https://www.metoffice.gov.uk/hadobs/hadghcnd/)
+
+### Clouds
+
+- [CERES](https://ceres.larc.nasa.gov/data/)
+- [International Satellite Cloud Climatology Project (ISCCP)](https://isccp.giss.nasa.gov/) 
+
+### Large ensembles
+
+- [C20C+ Detection and Attribution Project](https://portal.nersc.gov/c20c/) (80 TB)
+- [CESM Large Ensemble Community Project](https://www.cesm.ucar.edu/projects/community-projects/LENS/)
+
+### Others
+- [CLIMDEX](https://www.climdex.org/) 
+- [Hadley Centre Sea Ice and Sea Surface Temperature data set (HadISST)](https://www.metoffice.gov.uk/hadobs/hadisst/) 
+- [Global Historical Climatology Network](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily) (GHCNd) 
