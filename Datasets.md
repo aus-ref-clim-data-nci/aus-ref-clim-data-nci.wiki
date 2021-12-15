@@ -3,6 +3,8 @@ A stocktake of relevant datasets was undertaken in April 2021 (see [spreadsheet]
 Below is a tentative list of datasets to be included in the collection (stored at `/g/data/ia39` unless otherwise stated).
 Many are partial as opposed to complete replicas.
 
+We might need to consider the [CREATE-IP](https://esgf-node.llnl.gov/projects/create-ip/) version of some of these datasets as well.
+
 ### Australian
 
 - *BARRA (ma05/cj37)*
