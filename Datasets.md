@@ -1,6 +1,7 @@
 A stocktake of relevant datasets was undertaken in April 2021 (see [spreadsheet](https://docs.google.com/spreadsheets/d/1gDlvRsg8OjiiTi2KKs4le9STxg_iCvBGLvRd33LDfq8/edit?usp=sharing)).
 
-Below is a tentative list of datasets to be included in the collection (stored at `/g/data/ia39` unless otherwise stated).
+Below is a tentative list of datasets to be included in the collection
+(stored at `/g/data/ia39` unless otherwise stated in italics).
 Many are partial as opposed to complete replicas.
 
 We might need to consider the [CREATE-IP](https://esgf-node.llnl.gov/projects/create-ip/) version of some of these datasets as well.
