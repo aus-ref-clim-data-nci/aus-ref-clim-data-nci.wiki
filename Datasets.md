@@ -27,6 +27,7 @@ Ocean:
 - [ECMWF Ocean Reanalysis System (ORAS5)](https://www.ecmwf.int/en/research/climate-reanalysis/ocean-reanalysis)
 - Copernicus Marine Environment Monitoring Service (CMEMS) reanalysis
 - [Simple Ocean Data Assimilation (SODA)](https://www.soda.umd.edu/)
+- *Bluelink Ocean Reanalysis (gb6)*
 
 Sea level:
 - Copernicus Marine Environment Monitoring Service (CMEMS) sea level
