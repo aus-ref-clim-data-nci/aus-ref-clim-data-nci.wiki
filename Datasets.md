@@ -35,11 +35,11 @@ Atmosphere:
 
 | Dataset | NCI project | Available timescales |
 | ---     | ---         | ---                  |
-| [CPC Merged Analysis of Precipitation (CMAP)](https://www.cpc.ncep.noaa.gov/products/global_precip/html/wpage.cmap.html) |  |  |
-| [Frequent Rainfall Observations on GridS (FROGS)](https://frogs.prod.lamp.cnrs.fr/) |  |  |
-| [NOAA CPC Morphing Technique (CMORPH) precipitation](https://www.cpc.ncep.noaa.gov/products/janowiak/cmorph_description.html) |  |  |
-| [Global Precipitation Climatology Centre (GPCC)](https://www.dwd.de/EN/ourservices/gpcc/gpcc.html) |  |  |
-| [Global Precipitation Climatology Project (GPCP)](https://www.ncei.noaa.gov/products/climate-data-records/precipitation-gpcp-daily) |  |  |
+| [CPC Merged Analysis of Precipitation (CMAP)](https://www.cpc.ncep.noaa.gov/products/global_precip/html/wpage.cmap.html) |  | mon, pentad (1979-present) |
+| [Frequent Rainfall Observations on GridS (FROGS)](https://frogs.prod.lamp.cnrs.fr/) |  | day |
+| [NOAA CPC Morphing Technique (CMORPH) precipitation](https://www.cpc.ncep.noaa.gov/products/janowiak/cmorph_description.html) |  | 30min, 3hr, day (2003 - present) |
+| [Global Precipitation Climatology Centre (GPCC)](https://www.dwd.de/EN/ourservices/gpcc/gpcc.html) |  | mon (1891-2019), day (1982-2019) |
+| [Global Precipitation Climatology Project (GPCP)](https://www.ncei.noaa.gov/products/climate-data-records/precipitation-gpcp-daily) |  | day (1996-present), mon |
 | [Integrated Multi-satellitE Retrievals for GPM (GPM-IMERGE)](http://climate-cms.wikis.unsw.edu.au/GPM-IMERG) |  |  |
 | Global Sub-Daily Rainfall Dataset (GSDR) |  |  |
 
