@@ -20,9 +20,9 @@ We might need to consider the [CREATE-IP](https://esgf-node.llnl.gov/projects/cr
 Atmosphere:
 | Dataset | Realm | NCI project | Available timescales |
 | ---     | ---   | ---         | ---                  |
-| [Twentieth Century Reanalysis (20CR)](https://psl.noaa.gov/data/20thC_Rean/) | Atmosphere |  |  |
-| [Japanese 55-year Reanalysis (JRA-55)](https://jra.kishou.go.jp/JRA-55/index_en.html) | Atmosphere |  | 
-| [Modern Era Retrospective-Analysis for Research and Applications (MERRA2)](https://gmao.gsfc.nasa.gov/reanalysis/MERRA-2/) | Atmosphere |  |  |
+| [Twentieth Century Reanalysis (20CR)](https://psl.noaa.gov/data/20thC_Rean/) | Atmosphere |  | 3hr, day, mon (1836-2015) |
+| [Japanese 55-year Reanalysis (JRA-55)](https://jra.kishou.go.jp/JRA-55/index_en.html) | Atmosphere |  | 3hr, 6hr, day, mon (1958-present) |
+| [Modern Era Retrospective-Analysis for Research and Applications (MERRA2)](https://gmao.gsfc.nasa.gov/reanalysis/MERRA-2/) | Atmosphere |  | 1hr, 3hr, 6hr, day, mon (1980-present) |
 | ERA-Interim | Atmosphere | ub4 |  |
 | ERA5 | Atmosphere | zz93, rt52 (may need to store fields that NCI won't support in ia39) |  |
 | [Climate Forecast System Reanalysis (CFSR)](https://cfs.ncep.noaa.gov/cfsr/) | Coupled |  |  |
