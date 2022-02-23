@@ -1,5 +1,7 @@
 A stocktake of relevant datasets was undertaken in April 2021 (see [spreadsheet](https://docs.google.com/spreadsheets/d/1gDlvRsg8OjiiTi2KKs4le9STxg_iCvBGLvRd33LDfq8/edit?usp=sharing)).
 
+We're also collecting survey responses at: https://forms.gle/4BiXS3wtEPAwCgA6A
+
 Below is a tentative list of datasets to be included in the collection
 (stored at `/g/data/ia39` unless otherwise stated in italics).
 Many are partial as opposed to complete replicas.
